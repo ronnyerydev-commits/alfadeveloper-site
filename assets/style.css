@@ -93,3 +93,15 @@ footer a { color: var(--ink-soft); }
   .product { grid-template-columns: 1fr; }
   .btn.ghost { margin: 12px 0 0; }
 }
+
+/* Aplicativos */
+.grid.apps { grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); }
+.app { display: flex; flex-direction: column; gap: 14px; }
+.app-head { display: flex; align-items: center; gap: 14px; }
+.app-head img { border-radius: 14px; flex: none; }
+.app-head h3 { margin: 0 0 4px; font-size: 1.15rem; }
+.status { font-size: .8rem; font-weight: 600; color: var(--ink-soft); background: #eef2f7; padding: 3px 10px; border-radius: 99px; }
+.status.on { color: #166534; background: #dcfce7; }
+.app-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: auto; }
+.app-links a { font-weight: 600; padding: 6px 0; }
+section.line { border-top: 1px solid var(--line); }
